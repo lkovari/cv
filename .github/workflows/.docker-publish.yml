@@ -40,3 +40,11 @@ jobs:
           platforms: linux/amd64,linux/arm64
           push: true
           tags: ghcr.io/lkovari/cv:latest
+          labels: |
+            org.opencontainers.image.source=https://github.com/lkovari/cv
+            org.opencontainers.image.title=László Kővári CV
+            org.opencontainers.image.description=Personal CV website of László Kővári, Senior Full-Stack Developer. Nginx serves the English CV PDF. Run the image and open http://localhost:1965.
+          annotations: |
+            index:org.opencontainers.image.source=https://github.com/lkovari/cv
+            index:org.opencontainers.image.title=László Kővári CV
+            index:org.opencontainers.image.description=Personal CV website of László Kővári, Senior Full-Stack Developer. Nginx serves the English CV PDF. Run the image and open http://localhost:1965.
